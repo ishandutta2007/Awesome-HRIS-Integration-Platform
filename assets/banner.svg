@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#312e81" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.3">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Dynamic Background Data Flow Lines -->
+  <g fill="none" stroke-width="2" opacity="0.45">
+    <path d="M -50 220 Q 300 140 600 220 T 1250 180" stroke="#38bdf8" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-200" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M -50 80 Q 350 160 700 80 T 1250 110" stroke="#c084fc" stroke-dasharray="12 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="200" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Dynamic Floating Pills in Background (kept away from center text) -->
+  <g opacity="0.75">
+    <g>
+      <rect x="60" y="36" width="130" height="28" rx="14" fill="url(#pillGrad)" stroke="#38bdf8" stroke-width="1"/>
+      <text x="125" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7dd3fc" text-anchor="middle">Unified HRIS API</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="1000" y="36" width="140" height="28" rx="14" fill="url(#pillGrad)" stroke="#818cf8" stroke-width="1"/>
+      <text x="1070" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#a5b4fc" text-anchor="middle">SCIM 2.0 Sync</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="75" y="236" width="145" height="28" rx="14" fill="url(#pillGrad)" stroke="#c084fc" stroke-width="1"/>
+      <text x="147" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#e9d5ff" text-anchor="middle">Payroll &amp; Benefits</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="985" y="236" width="150" height="28" rx="14" fill="url(#pillGrad)" stroke="#38bdf8" stroke-width="1"/>
+      <text x="1060" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7dd3fc" text-anchor="middle">Enterprise iPaaS</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Animated Pulse Nodes -->
+  <circle cx="240" cy="150" r="4" fill="#38bdf8" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="150" r="4" fill="#c084fc" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle Backdrop for guaranteed readability -->
+  <rect x="220" y="75" width="760" height="150" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="url(#accentGrad)" stroke-width="1.5"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="138" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">
+    Awesome HRIS Integration Platform
+  </text>
+  <text x="600" y="176" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+    Unified HRIS APIs • SCIM User Lifecycle • Payroll Pipelines • Enterprise iPaaS
+  </text>
+  <line x1="420" y1="196" x2="780" y2="196" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round"/>
+</svg>
