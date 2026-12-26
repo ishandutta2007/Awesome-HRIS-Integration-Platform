@@ -69,82 +69,82 @@ The global HRIS and enterprise integration (iPaaS / Unified API) market is estim
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code self-hostable workflow automation platform (Workato/Zapier alternative) featuring 400+ nodes, custom Python/JS code blocks, and webhook triggers for HRIS-to-IT/Slack/Payroll orchestration.
 
-- **[Odoo Community HR (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community HR (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and HCM platform offering XML-RPC/JSON-RPC APIs, LDAP/OAuth connectors, and OCA integration modules for external payroll and time-tracking sync.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Apache-2.0 open-source Identity and Access Management (IAM) solution supporting SCIM 2.0 user provisioning, LDAP federation, and SSO/RBAC group sync from HRIS directories.
 
-- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Apache-2.0 declarative YAML workflow and event-driven orchestrator connecting HRIS webhooks, SFTP payroll files, and REST APIs with built-in retries and lineage.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   MIT-licensed open-source Identity Provider supporting SCIM 2.0 user provisioning, LDAP federation, and webhook event triggers to sync HRIS directory changes into SSO/RBAC groups.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed open-source no-code business and HR automation platform with a visual builder, TypeScript connector framework, and self-hosted Docker deployment.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   MIT-licensed durable execution engine orchestrating multi-step employee joiner-mover-leaver (JML) sagas across HRIS, Okta/Authentik, Snipe-IT, Slack, and payroll APIs with guaranteed retries.
 
-- **[Prefect (`PrefectHQ/prefect`)](https://github.com/PrefectHQ/prefect)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+- **[Prefect (`PrefectHQ/prefect`)](https://github.com/PrefectHQ/prefect)** [![GitHub_Stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
   Apache-2.0 Python-native workflow orchestration platform for scheduling, monitoring, and retrying HRIS-to-warehouse data pipelines and automated people-ops syncs.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   ELv2 / MIT open-source data integration platform featuring incremental connectors for BambooHR, Workday, Greenhouse, Lever, Gusto, and ADP into data warehouses and analytics lakes.
 
-- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   AGPL-3.0 open-source developer platform turning Python, TypeScript, and Go scripts into scheduled HRIS sync jobs, approval workflows, and internal people-ops portals.
 
-- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub_Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
   Apache-2.0 asset-centric data orchestrator for building, testing, and monitoring people-analytics, compensation, and HRIS-to-BI data pipelines.
 
-- **[Ory Kratos (`ory/kratos`)](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos (`ory/kratos`)](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Apache-2.0 cloud-native identity and user management system with webhook-driven lifecycle hooks for syncing employee onboarding/offboarding events.
 
-- **[Automatisch (`automatisch/automatisch`)](https://github.com/automatisch/automatisch)** [![GitHub stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
+- **[Automatisch (`automatisch/automatisch`)](https://github.com/automatisch/automatisch)** [![GitHub_Stars](https://img.shields.io/github/stars/automatisch/automatisch?style=social&color=white)](https://github.com/automatisch/automatisch/stargazers)  
   AGPL-3.0 self-hosted Zapier alternative automating webhook and SaaS workflows inside private infrastructure.
 
-- **[Nango (`NangoHQ/nango`)](https://github.com/NangoHQ/nango)** [![GitHub stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
+- **[Nango (`NangoHQ/nango`)](https://github.com/NangoHQ/nango)** [![GitHub_Stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
   Elastic-licensed open-source product integration platform managing OAuth flows, token refreshes, rate limits, and bidirectional data sync scripts across 250+ HRIS and SaaS APIs.
 
-- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   MIT-licensed SDK for detecting and anonymizing sensitive employee PII (SSNs, national IDs, bank accounts, addresses) in HRIS integration logs and analytics pipelines.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 100% open-source HR and payroll suite exposing comprehensive REST APIs, webhooks, and Frappe Data Migration connectors for syncing employee records with external payroll and ERP apps.
 
-- **[Benthos / Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Benthos / Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Apache-2.0 declarative stream processor and connector bridge ideal for transforming, PII-redacting, and routing real-time HRIS webhook events into Kafka, Postgres, or S3.
 
-- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
+- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
   Apache-2.0 enterprise integration framework implementing Enterprise Integration Patterns (EIPs) with 300+ components for SAP, Workday, LDAP, and REST/SOAP HR pipelines.
 
-- **[dlt - data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt - data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Apache-2.0 lightweight Python ELT library enabling data and people-analytics engineers to build schema-evolving incremental pipelines from HRIS and ATS REST APIs.
 
-- **[RudderStack (`rudderlabs/rudder-server`)](https://github.com/rudderlabs/rudder-server)** [![GitHub stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
+- **[RudderStack (`rudderlabs/rudder-server`)](https://github.com/rudderlabs/rudder-server)** [![GitHub_Stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
   AGPL-3.0 open-source customer and employee event data pipeline for routing HRIS/ATS events into warehouses and downstream SaaS tools.
 
-- **[GraphQL Mesh (`ardatan/graphql-mesh`)](https://github.com/ardatan/graphql-mesh)** [![GitHub stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
+- **[GraphQL Mesh (`ardatan/graphql-mesh`)](https://github.com/ardatan/graphql-mesh)** [![GitHub_Stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
   MIT-licensed gateway for federating multiple heterogeneous HRIS, ATS, and payroll REST/SOAP/gRPC APIs into a single unified GraphQL endpoint.
 
-- **[Meltano (`meltano/meltano`)](https://github.com/meltano/meltano)** [![GitHub stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
+- **[Meltano (`meltano/meltano`)](https://github.com/meltano/meltano)** [![GitHub_Stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
   MIT-licensed CLI-first DataOps platform wrapping 600+ open-source Singer taps and targets for version-controlled HRIS, ATS, and payroll data extraction.
 
-- **[Panora (`panoratech/Panora`)](https://github.com/panoratech/Panora)** [![GitHub stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
+- **[Panora (`panoratech/Panora`)](https://github.com/panoratech/Panora)** [![GitHub_Stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
   MIT-licensed open-source Unified API platform (Merge/Kombo alternative) providing a single normalized REST/GraphQL schema, webhook engine, and OAuth/API-key vault across HRIS, ATS, CRM, and Accounting tools.
 
-- **[Apache Camel Karavan (`apache/camel-karavan`)](https://github.com/apache/camel-karavan)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel-karavan?style=social&color=white)](https://github.com/apache/camel-karavan/stargazers)  
+- **[Apache Camel Karavan (`apache/camel-karavan`)](https://github.com/apache/camel-karavan)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel-karavan?style=social&color=white)](https://github.com/apache/camel-karavan/stargazers)  
   Apache-2.0 low-code visual designer for Apache Camel, simplifying SAP, Workday, LDAP, and REST/SOAP HR integration flows.
 
-- **[Evolveum midPoint (`Evolveum/midpoint`)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[Evolveum midPoint (`Evolveum/midpoint`)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   AGPL-3.0 comprehensive open-source Identity Governance and Administration (IGA) platform synchronizing HRIS authoritative employee feeds into Active Directory, LDAP, SCIM, and SaaS apps.
 
-- **[Apache Syncope (`apache/syncope`)](https://github.com/apache/syncope)** [![GitHub stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+- **[Apache Syncope (`apache/syncope`)](https://github.com/apache/syncope)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
   Apache-2.0 enterprise open-source digital identity and provisioning engine automating joiner-mover-leaver (JML) account lifecycles from HRIS sources to downstream systems.
 
 ### 🧩 Additional Strong Open-Source Options
